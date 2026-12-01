@@ -2,12 +2,12 @@
   "login": "dev-khoi",
   "year": 2026,
   "seed": 1299292730,
-  "contributions": 570,
-  "activeWeeks": 38,
+  "contributions": 575,
+  "activeWeeks": 39,
   "longestStreak": 25,
-  "scale": 0.9054226316616387,
-  "fullness": 0.7775277720645365,
-  "twinkle": 0.32,
+  "scale": 0.9057964742865345,
+  "fullness": 0.7778232998312526,
+  "twinkle": 0.33,
   "weeks": [
     {
       "index": 0,
@@ -348,8 +348,8 @@
     {
       "index": 48,
       "startsOn": "2026-11-30",
-      "count": 0,
-      "observed": false,
+      "count": 5,
+      "observed": true,
       "longest": false
     },
     {
@@ -408,6 +408,6 @@
       "share": 0.047619047619047616
     }
   ],
-  "observedOn": "2026-11-29",
+  "observedOn": "2026-11-30",
   "demo": false
 }
