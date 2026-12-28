@@ -3,7 +3,7 @@
   "login": "dev-khoi",
   "accountId": "U_kgDOCty6KQ",
   "year": 2026,
-  "observedOn": "2026-12-26",
+  "observedOn": "2026-12-27",
   "contributionSource": "github-visible",
   "days": [
     {
@@ -1444,6 +1444,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ],
