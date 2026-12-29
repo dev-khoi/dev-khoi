@@ -377,7 +377,7 @@
       "index": 52,
       "startsOn": "2026-12-28",
       "count": 0,
-      "observed": false,
+      "observed": true,
       "longest": false
     }
   ],
@@ -408,6 +408,6 @@
       "share": 0.047619047619047616
     }
   ],
-  "observedOn": "2026-12-27",
+  "observedOn": "2026-12-28",
   "demo": false
 }
